@@ -1,0 +1,14 @@
+body
+{
+    background-color: black;
+}
+form
+{
+    align-content: center;
+    background-color: aqua;
+    width: 40%;
+    padding: 2%;
+    border-radius: 15px;
+    margin: auto;
+    box-shadow: 1% 1% black;
+}
